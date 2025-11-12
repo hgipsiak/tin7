@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Lista pacjentów: </h1>
+    <% if(data != 'undefined' && data.length > 0) { %>
+        <table>
+            <tr>
+                <th>
+                    Id Pacjenta
+                </th>
+                <th>
+                    Imię
+                </th>
+                <th>
+                    Nazwisko
+                </th>
+                <th>
+                    Data Urodzenia
+                </th>
+            </tr>
+            <% for(let i = 0; i < data.length; i++) { %>
+                <tr>
+                    <td>
+                        <%= data.idPacjenta %>
+                    </td>
+                    <td>
+                        <%= data.imie %>
+                    </td>
+                    <td>
+                        <%= data.nazwisko %>
+                    </td>
+                    <td>
+                        <%= data.dataUrodzenia %>
+                    </td>
+                </tr>
+            <% } %>
+        </table>
+    <% } %>
+</body>
+</html>
